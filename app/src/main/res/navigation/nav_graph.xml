@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/animalListFragment">
+
+    <fragment
+        android:id="@+id/animalListFragment"
+        android:name="com.example.zoologicoapp.ui.list.AnimalListFragment"
+        android:label="@string/title_animals">
+
+        <action
+            android:id="@+id/action_animalListFragment_to_animalDetailFragment"
+            app:destination="@id/animalDetailFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/animalDetailFragment"
+        android:name="com.example.zoologicoapp.ui.detail.AnimalDetailFragment"
+        android:label="@string/title_detail">
+
+        <argument
+            android:name="animalId"
+            app:argType="integer" />
+    </fragment>
+
+</navigation>

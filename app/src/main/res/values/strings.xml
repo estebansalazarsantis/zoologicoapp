@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">ZoologicoApp</string>
+    <string name="title_animals">Animales</string>
+    <string name="title_detail">Detalle del animal</string>
+    <string name="label_species">Especie</string>
+    <string name="label_habitat">Hábitat</string>
+    <string name="label_diet">Dieta</string>
+    <string name="label_conservation">Estado de conservación</string>
+    <string name="label_life_expectancy">Esperanza de vida</string>
+    <string name="label_weight">Peso promedio</string>
+    <string name="label_height">Altura promedio</string>
+    <string name="button_email">Solicitar información</string>
+    <string name="loading">Cargando...</string>
+    <string name="error_loading">Ocurrió un error al cargar la información</string>
+    <string name="email_subject">Solicitud de información del animal</string>
+    <string name="email_body">Hola, me gustaría obtener más información sobre este animal.</string>
+</resources>
